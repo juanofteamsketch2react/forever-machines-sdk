@@ -218,3 +218,18 @@ allowlist widened for the Godot download host; I'll propose that when phase 1 st
 - Web export opened in headless Chromium (Playwright): the Road loads, `#2` opens Level 2 (if unlocked), a tap/hold plays
   it to the win/lose card, no console errors; screenshot reviewed.
 - End-to-end dry run of the weekly task producing a PR with contact sheet and playtest numbers.
+
+## Direction update 3 (latest)
+
+- **Home:** forevermachines.net/games (the web export is served from that path; `#N` deep links per level).
+- **No accounts, ever.** Each player gets a random silly name ("Damp Kettle 42") and a random silly avatar, both
+  seeded from an anonymous player id kept on the device: a procedural blob face with random hat, eyes, nose,
+  moustache, colours. A re-roll button, no typing. Leaderboards show name + avatar.
+- **All music and sound comes from the Forever Machines SDK.** On the web, the Godot page drives
+  `@forevermachines/sdk` through the kit (games never touch JavaScript): each level's cabinet plays a machine as its
+  music (drift on, wind down between games), and sound effects are `machine.note(...)` calls into a dedicated
+  crude-foley machine (farts, burps, slaps, boings) authored for the collection. `kit/fg_sfx.gd` stays only as the
+  silent/offline fallback for the headless playtest. Native exports later use the iOS/Android SDK through plugins.
+- **Visual references to study:** Temperamento Studios' visual style, the lighting of the whenemma.com 3D world,
+  Patchbay, and the Forever Machines retreat stills. Not yet looked at from here (those sites aren't reachable from
+  this container's network).
