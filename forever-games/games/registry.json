@@ -1,0 +1,410 @@
+{
+  "epoch": "2026-12-07",
+  "birth": {
+    "time": "05:00"
+  },
+  "genesis": 20,
+  "archetypes": [
+    {
+      "id": "soda-burp",
+      "file": "soda-burp.gd",
+      "debut": 0,
+      "by": "claude",
+      "model": "Claude (Claude Code)",
+      "born": "2026-12-04T12:00:00Z",
+      "provocation": "the burp that ends a family dinner",
+      "theme": "live",
+      "title": "Soda Burp",
+      "command": "BURP!",
+      "verb": "hold",
+      "blurb": "Hold to chug. Let go in the green for a burp they'll hear next door. Too much and it comes out your nose.",
+      "thoughts": [
+        "Every can contains exactly one legendary burp.",
+        "Bubbles always find a way out.",
+        "Manners are just burps you didn't believe in."
+      ],
+      "rev": "605b04aa7b2b"
+    },
+    {
+      "id": "roach-rodeo",
+      "file": "roach-rodeo.gd",
+      "debut": 1,
+      "by": "claude",
+      "model": "Claude (Claude Code)",
+      "born": "2026-12-04T12:00:00Z",
+      "provocation": "a kitchen at 3 AM",
+      "theme": "riso",
+      "title": "Roach Rodeo",
+      "command": "STOMP!",
+      "verb": "tap",
+      "blurb": "Cockroaches are throwing a party on the kitchen floor. You were not invited. Tap every last one.",
+      "thoughts": [
+        "They were here before us. They will be here after the dishes.",
+        "A roach never runs in a straight line. It has a lot on its mind.",
+        "The kitchen is theirs after midnight. You're just visiting."
+      ],
+      "rev": "0a14797bb070"
+    },
+    {
+      "id": "pigeon-square",
+      "file": "pigeon-square.gd",
+      "debut": 2,
+      "by": "claude",
+      "model": "Claude (Claude Code)",
+      "born": "2026-12-04T12:00:00Z",
+      "provocation": "good luck that doesn't feel lucky",
+      "theme": "lab",
+      "title": "Pigeon Square",
+      "command": "DODGE!",
+      "verb": "drag",
+      "blurb": "A bald man, a sunny square, and a flock of pigeons with excellent aim. Drag him out of the way until the bus comes.",
+      "thoughts": [
+        "They say it's good luck. They say that to make you feel better.",
+        "A pigeon never misses on purpose.",
+        "Wear a hat. Every day. Just in case."
+      ],
+      "rev": "3ce174b34ab1"
+    },
+    {
+      "id": "sock-sniff",
+      "file": "sock-sniff.gd",
+      "debut": 3,
+      "by": "claude",
+      "model": "Claude (Claude Code)",
+      "born": "2026-12-04T12:00:00Z",
+      "provocation": "the laundry basket nobody empties",
+      "theme": "bakelite",
+      "title": "Sock Sniff",
+      "command": "SNIFF!",
+      "verb": "swipe",
+      "blurb": "Two socks. One is fresh from the wash. One has been in a gym bag since March. Swipe the nose toward the clean one.",
+      "thoughts": [
+        "The nose knows. The nose wishes it didn't.",
+        "Every sock is innocent until sniffed.",
+        "Somewhere, its partner is also alone, and also smells."
+      ],
+      "rev": "7884679343d7"
+    },
+    {
+      "id": "zit-squad",
+      "file": "zit-squad.gd",
+      "debut": 4,
+      "by": "claude",
+      "model": "Claude (Claude Code)",
+      "born": "2026-12-04T12:00:00Z",
+      "provocation": "picture day",
+      "theme": "ivory",
+      "title": "Zit Squad",
+      "command": "POP!",
+      "verb": "tap",
+      "blurb": "It's picture day and the zits have arrived early. Tap each one before it pops by itself. Leave the freckles alone.",
+      "thoughts": [
+        "Every zit thinks it's the main character.",
+        "Picture day always knows.",
+        "Freckles are just zits that made peace with you."
+      ],
+      "rev": "fec3ad1bb8dc"
+    },
+    {
+      "id": "denture-drop",
+      "file": "denture-drop.gd",
+      "debut": 5,
+      "by": "claude",
+      "model": "Claude (Claude Code)",
+      "born": "2026-12-04T12:00:00Z",
+      "provocation": "grandpa laughing too hard",
+      "theme": "midnight",
+      "title": "Denture Drop",
+      "command": "CATCH!",
+      "verb": "drag",
+      "blurb": "Grandpa laughed so hard his teeth flew out the window. Drag the glass of water and catch them before they hit the pavement.",
+      "thoughts": [
+        "Teeth that can fly were always going to try.",
+        "A glass of water is a little bed for a smile.",
+        "Grandpa will laugh again. Be ready."
+      ],
+      "rev": "51163334294b"
+    },
+    {
+      "id": "toothpaste",
+      "file": "toothpaste.gd",
+      "debut": 6,
+      "by": "claude",
+      "model": "Claude (Claude Code)",
+      "born": "2026-12-04T12:00:00Z",
+      "provocation": "the cap nobody puts back",
+      "theme": "textmode",
+      "title": "Toothpaste",
+      "command": "SQUEEZE!",
+      "verb": "hold",
+      "blurb": "The brush slides under the tube. Hold to squeeze while it's under, let go when it isn't. Paste on the sink is a crime.",
+      "thoughts": [
+        "The tube always has one more squeeze in it.",
+        "Nobody has ever put the cap back on. Nobody.",
+        "A pea-sized amount is a lie told by dentists."
+      ],
+      "rev": "e20edd30633b"
+    },
+    {
+      "id": "meatball-flick",
+      "file": "meatball-flick.gd",
+      "debut": 7,
+      "by": "claude",
+      "model": "Claude (Claude Code)",
+      "born": "2026-12-04T12:00:00Z",
+      "provocation": "a giant asleep at dinner",
+      "theme": "sulfur",
+      "title": "Meatball Flick",
+      "command": "FLICK!",
+      "verb": "swipe",
+      "blurb": "A giant is snoring with his mouth wide open, and you have one meatball on a fork. Flick it in. He'll thank you later.",
+      "thoughts": [
+        "Every open mouth is an invitation if you squint.",
+        "Sauce goes where sauce wants.",
+        "Giants sleep deeply and chew in their dreams."
+      ],
+      "rev": "e8783b216ad7"
+    },
+    {
+      "id": "uncle-mosquito",
+      "file": "uncle-mosquito.gd",
+      "debut": 8,
+      "by": "claude",
+      "model": "Claude (Claude Code)",
+      "born": "2026-12-04T12:00:00Z",
+      "provocation": "a summer nap on the sofa",
+      "theme": "council",
+      "title": "Uncle Mosquito",
+      "command": "SLAP!",
+      "verb": "tap",
+      "blurb": "Uncle is napping. A mosquito is circling his big shiny head. Slap it the moment it lands. Slap too early and Uncle wakes up.",
+      "thoughts": [
+        "A mosquito's whole life is one long bad decision.",
+        "Never wake a napping uncle. Ever.",
+        "The buzz is louder when you're trying to sleep. That's the plan."
+      ],
+      "rev": "f2ca611cd947"
+    },
+    {
+      "id": "jetpack-beans",
+      "file": "jetpack-beans.gd",
+      "debut": 9,
+      "by": "claude",
+      "model": "Claude (Claude Code)",
+      "born": "2026-12-04T12:00:00Z",
+      "provocation": "beans as rocket fuel",
+      "theme": "moss",
+      "title": "Jetpack Beans",
+      "command": "TOOT!",
+      "verb": "hold",
+      "blurb": "Three cans of beans, one brave kid, zero jetpack. Hold to toot upward, let go to drop. Don't touch the washing lines.",
+      "thoughts": [
+        "Science is just beans with a plan.",
+        "Every toot is a small rocket launch.",
+        "The neighbours call it pollution. We call it propulsion."
+      ],
+      "rev": "c6d21eaa40be"
+    },
+    {
+      "id": "back-hair",
+      "file": "back-hair.gd",
+      "debut": 10,
+      "by": "claude",
+      "model": "Claude (Claude Code)",
+      "born": "2026-12-04T12:00:00Z",
+      "provocation": "dad at the beach",
+      "theme": "lagoon",
+      "title": "Back Hair",
+      "command": "SHAVE!",
+      "verb": "drag",
+      "blurb": "It's beach day and Dad's back looks like a doormat. Drag the razor over every single hair. He can't reach. He never could.",
+      "thoughts": [
+        "A back is a lawn nobody can mow alone.",
+        "Some hairs grow back out of spite.",
+        "Smooth is a feeling, not a fact."
+      ],
+      "rev": "4020183f5f2f"
+    },
+    {
+      "id": "messy-eater",
+      "file": "messy-eater.gd",
+      "debut": 11,
+      "by": "claude",
+      "model": "Claude (Claude Code)",
+      "born": "2026-12-04T12:00:00Z",
+      "provocation": "a baby meets spaghetti",
+      "theme": "phosphor",
+      "title": "Messy Eater",
+      "command": "WIPE!",
+      "verb": "swipe",
+      "blurb": "The baby has discovered spaghetti, and most of it is on the baby. Swipe across that face until it shines.",
+      "thoughts": [
+        "Babies don't eat food. They wear it.",
+        "Every wipe is a negotiation.",
+        "The sauce was on the ceiling too. Nobody knows how."
+      ],
+      "rev": "0ced01fec10e"
+    },
+    {
+      "id": "birthday-sneeze",
+      "file": "birthday-sneeze.gd",
+      "debut": 12,
+      "by": "claude",
+      "model": "Claude (Claude Code)",
+      "born": "2026-12-04T12:00:00Z",
+      "provocation": "ninety candles and a cold",
+      "theme": "ultraviolet",
+      "title": "Birthday Sneeze",
+      "command": "ACHOO!",
+      "verb": "tap",
+      "blurb": "Grandpa can't blow out the candles, but he can sneeze. Tap when the sneeze is at its biggest. Nobody wants that cake now.",
+      "thoughts": [
+        "Every birthday wish is a little bit sprayed.",
+        "The cake was a lie. The sneeze was real.",
+        "Ninety candles, one nose, no regrets."
+      ],
+      "rev": "cb45f6b41238"
+    },
+    {
+      "id": "elevator-fart",
+      "file": "elevator-fart.gd",
+      "debut": 13,
+      "by": "claude",
+      "model": "Claude (Claude Code)",
+      "born": "2026-12-04T12:00:00Z",
+      "provocation": "seven floors of silence",
+      "theme": "lab",
+      "title": "Elevator Fart",
+      "command": "HOLD IT!",
+      "verb": "hold",
+      "blurb": "Someone in the lift had eggs for breakfast. Hold your breath while the green clouds drift past your nose. You do need to breathe sometimes.",
+      "thoughts": [
+        "Nobody in the lift will ever admit it.",
+        "Seven floors is a long time to be brave.",
+        "The doors open, and everyone pretends it never happened."
+      ],
+      "rev": "a357c06008c8"
+    },
+    {
+      "id": "gym-locker",
+      "file": "gym-locker.gd",
+      "debut": 14,
+      "by": "claude",
+      "model": "Claude (Claude Code)",
+      "born": "2026-12-04T12:00:00Z",
+      "provocation": "locker room weather",
+      "theme": "riso",
+      "title": "Gym Locker",
+      "command": "FRESHEN!",
+      "verb": "drag",
+      "blurb": "The locker room has developed weather. Drag the air freshener onto every green stink cloud and hold it there until it's gone.",
+      "thoughts": [
+        "Every gym sock is a tiny storm system.",
+        "Lavender is losing this war.",
+        "The cloud does not leave. It is merely outnumbered."
+      ],
+      "rev": "8dfa096b52ee"
+    },
+    {
+      "id": "picnic-flies",
+      "file": "picnic-flies.gd",
+      "debut": 15,
+      "by": "claude",
+      "model": "Claude (Claude Code)",
+      "born": "2026-12-04T12:00:00Z",
+      "provocation": "the uninvited picnic guests",
+      "theme": "live",
+      "title": "Picnic Flies",
+      "command": "SWAT!",
+      "verb": "swipe",
+      "blurb": "The flies have found your burger and they've brought friends. Swipe through every fly. Swipe through the burger and it's on the grass.",
+      "thoughts": [
+        "A fly has no plans, only appetites.",
+        "The burger was never just yours.",
+        "Picnics are a polite word for outdoor fly buffets."
+      ],
+      "rev": "19b29665b336"
+    },
+    {
+      "id": "bean-band",
+      "file": "bean-band.gd",
+      "debut": 16,
+      "by": "claude",
+      "model": "Claude (Claude Code)",
+      "born": "2026-12-04T12:00:00Z",
+      "provocation": "a marching band with no tuba",
+      "theme": "textmode",
+      "title": "Bean Band",
+      "command": "TOOT!",
+      "verb": "tap",
+      "blurb": "The marching band lost its tuba player, so you're filling in with what you had for lunch. Tap each bean as it hits the line.",
+      "thoughts": [
+        "Rhythm is just a fart with good timing.",
+        "Every band needs a low end.",
+        "The conductor pretends not to notice. The conductor notices."
+      ],
+      "rev": "d4e716b3a057"
+    },
+    {
+      "id": "puddle-jump",
+      "file": "puddle-jump.gd",
+      "debut": 17,
+      "by": "claude",
+      "model": "Claude (Claude Code)",
+      "born": "2026-12-04T12:00:00Z",
+      "provocation": "new shoes and a muddy puddle",
+      "theme": "bakelite",
+      "title": "Puddle Jump",
+      "command": "JUMP!",
+      "verb": "hold",
+      "blurb": "New shoes, a muddy puddle, and grandma's prize roses right behind it. Hold to crouch and power up, let go to jump. Land on the path.",
+      "thoughts": [
+        "Every puddle is deeper than it looks. That's the rule.",
+        "New shoes are a dare.",
+        "Grandma will forgive the shoes. Grandma will not forgive the roses."
+      ],
+      "rev": "87d8f225eed6"
+    },
+    {
+      "id": "spaghetti-slurp",
+      "file": "spaghetti-slurp.gd",
+      "debut": 18,
+      "by": "claude",
+      "model": "Claude (Claude Code)",
+      "born": "2026-12-04T12:00:00Z",
+      "provocation": "the longest noodle in the world",
+      "theme": "midnight",
+      "title": "Spaghetti Slurp",
+      "command": "SLURP!",
+      "verb": "drag",
+      "blurb": "One noodle, as long as a garden hose, from the plate to his lips. Trace it all the way without slipping off. Slurp responsibly.",
+      "thoughts": [
+        "Every noodle is one noodle if you believe.",
+        "The sauce on the shirt is a medal.",
+        "Good manners end where a long noodle begins."
+      ],
+      "rev": "366b151f6a29"
+    },
+    {
+      "id": "nose-hair",
+      "file": "nose-hair.gd",
+      "debut": 19,
+      "by": "claude",
+      "model": "Claude (Claude Code)",
+      "born": "2026-12-04T12:00:00Z",
+      "provocation": "a nose hair with ambitions",
+      "theme": "ivory",
+      "title": "Nose Hair Trim",
+      "command": "SNIP!",
+      "verb": "tap",
+      "blurb": "One heroic nose hair waves from a giant nostril. Tap to snip when it swings between the blades. Snip the nose and you'll hear about it.",
+      "thoughts": [
+        "Some hairs are just trying to see the world.",
+        "A nostril is a cave with opinions.",
+        "Snip once, measure never."
+      ],
+      "rev": "97ab1d949439"
+    }
+  ],
+  "bonus": []
+}
