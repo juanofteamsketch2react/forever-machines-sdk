@@ -241,7 +241,10 @@
     // the Steam Deck (plugin.js marks its frames): Chromium's 'interactive' is a buffer of about 10 ms on Linux, and a
     // busy moment (a drag, Steam's overlay) emptied it: the sound stuck for an instant. 40 ms is still quick to play.
     const deck = document.documentElement.classList.contains('fm-deck');
-    const ac = new AC({ latencyHint: deck ? 0.04 : mobile ? 'playback' : 'interactive' });
+    // Android (Chrome and the app's WebView): 'playback' there is only ~21 ms, and with several machines playing together
+    // (each its own context) callbacks arrive late enough to drop out, heard as crackle. 60 ms gives every one room.
+    const android = /Android/i.test(navigator.userAgent);
+    const ac = new AC({ latencyHint: deck ? 0.04 : android ? 0.06 : mobile ? 'playback' : 'interactive' });
     const master = ac.createGain(); master.gain.value = 0;
     const fin0 = (x, d) => (typeof x === 'number' && isFinite(x) ? x : d);
     const out = ac.createGain();
@@ -1646,6 +1649,34 @@
         e.preventDefault();
         parent.postMessage({ fm: 'learn-ctx', key: w.dataset.key, label: ctlByKey[w.dataset.key].label, x: e.clientX, y: e.clientY }, '*');
       });
+      // touch and pencil have no right-click: press and hold a control still (half a second) for the same menu
+      let hold = null, heldId = null, swallowUntil = 0;
+      const holdOff = () => { if (hold) { clearTimeout(hold.t); hold = null; } };
+      window.addEventListener('pointerdown', (e) => {
+        if (learning || e.pointerType === 'mouse') return;
+        const w = e.target.closest && e.target.closest('.ctl[data-key]');
+        if (!w || !ctlByKey[w.dataset.key]) return;
+        holdOff();
+        const id = e.pointerId, x = e.clientX, y = e.clientY;
+        const c0 = ctlByKey[w.dataset.key], v0 = c0.kind === 'knob' && c0.get01 ? c0.get01() : null;
+        hold = { id, x, y, t: setTimeout(() => {
+          hold = null; heldId = id;
+          const c = ctlByKey[w.dataset.key];
+          if (v0 != null && c.get01() !== v0) { try { c.apply(v0); } catch (_) {} }
+          if (navigator.vibrate) try { navigator.vibrate(12); } catch (_) {}
+          parent.postMessage({ fm: 'learn-ctx', key: w.dataset.key, label: c.label, x, y }, '*');
+        }, 500) };
+      }, true);
+      window.addEventListener('pointermove', (e) => {
+        if (hold && e.pointerId === hold.id && Math.hypot(e.clientX - hold.x, e.clientY - hold.y) > 8) holdOff();
+      }, true);
+      const lift = (e) => {
+        if (hold && e.pointerId === hold.id) holdOff();
+        if (heldId !== null && e.pointerId === heldId) { heldId = null; swallowUntil = performance.now() + 400; }
+      };
+      window.addEventListener('pointerup', lift, true);
+      window.addEventListener('pointercancel', lift, true);
+      window.addEventListener('click', (e) => { if (performance.now() < swallowUntil) { swallowUntil = 0; e.preventDefault(); e.stopPropagation(); } }, true);
     }
     function learnOne(key) {
       document.querySelectorAll('.ctl.solo').forEach((x) => x.classList.remove('solo'));
@@ -1871,7 +1902,7 @@
       for (const x of opts) { const op = el('option', null, s, x.label); op.value = x.value; }
       s.value = value;
       const sel01 = () => { const i = opts.findIndex((x) => x.value === value); return opts.length > 1 ? Math.max(0, i) / (opts.length - 1) : 0; };
-      s.addEventListener('change', () => { value = s.value; remember(key, value); touched(key, sel01(), 'tap'); if (o.onChange) { try { o.onChange(value); } catch (e) { report(e); } } });
+      s.addEventListener('change', () => { value = s.value; remember(key, value); touched(key, sel01(), 'tap'); if (o.onChange) { try { o.onChange(value); } catch (e) { report(e); } } s.blur(); });   // (let go of the focus: in the apps' web view a held one ate the next click on another menu)
       if (keyRole) keySelects.push({ role: keyRole, el: wrap, opts, get: () => value, set: (v) => { if (opts.some((x) => x.value === v) && v !== value) { value = v; s.value = v; if (o.onChange) { try { o.onChange(v); } catch (e) { report(e); } } } } });
       registerCtl(key, o.label || '', wrap, (v01) => {
         const nv = opts[Math.min(opts.length - 1, Math.round(v01 * (opts.length - 1)))].value;

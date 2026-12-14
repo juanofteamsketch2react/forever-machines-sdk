@@ -199,6 +199,11 @@ public final class FMSession {
         updateNowPlaying()
     }
 
+    /// Records what the session plays (every machine, after the mix) to a file as it plays: .m4a for AAC, else WAV.
+    /// Power on first; stopRecording() closes the file.
+    public func record(to url: URL) throws { try output.record(to: url) }
+    public func stopRecording() { output.stopRecording() }
+
     /// The first smooth knobs wander slowly, so it never repeats exactly.
     public func drift(_ on: Bool) { driftOn = on; all(#"{"fm":"drift","on":\#(on)}"#) }
 

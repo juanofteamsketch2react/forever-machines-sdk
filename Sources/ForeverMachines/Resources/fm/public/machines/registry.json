@@ -439,6 +439,124 @@
         "Keep a secret and watch the whole street go quiet."
       ],
       "rev": "c26d29dfbe4d"
+    },
+    {
+      "id": "sublevel-six",
+      "file": "inv-022-sublevel-six.js",
+      "debut": 21,
+      "by": "claude",
+      "model": "Claude (Claude Code)",
+      "born": "2026-11-26T08:05:07.121Z",
+      "theme": "sulfur",
+      "provocation": "a parking garage at night in pixels",
+      "title": "Sublevel Six",
+      "blurb": "A parking garage at night, seen in cross-section, is a six-voice polysynth: every parked car with its headlights on holds one note of a big brassy chord, and only six can be lit at once. Tap an empty bay to park, tap a car to honk, drag it to another bay (or onto the ramp to send it home), hold it for high beams. A cruising car drives the levels as the arpeggio, the attendant's rotating lamp sweeps the filter across the chord, a drag on the ramp bends everything, and a tap on the sky brings thunder.",
+      "thoughts": [
+        "Eighteen bays and six voices. Somebody always walks home in the dark.",
+        "A chord is just who stayed late.",
+        "The attendant has kept the light turning all winter. Nobody has asked him for whom.",
+        "Headlights are how a car says its note out loud.",
+        "Every level down is a little more film noir."
+      ],
+      "rev": "9390a70bd7d4"
+    },
+    {
+      "id": "hot-railing",
+      "file": "inv-023-hot-railing.js",
+      "debut": 22,
+      "by": "claude",
+      "model": "Claude (Claude Code)",
+      "born": "2026-11-29T10:59:44.769Z",
+      "theme": "moss",
+      "provocation": "wind through a fence",
+      "title": "Hot Railing",
+      "blurb": "An iron railing out in today's real wind: the wind through the bars makes the ones in its range whistle, and gusts rattle them. Tap a bar to strike it, drag along the railing like a stick, flick or tap the sky for a gust. Hold a bar to heat it: hot iron plays a step or two flat, and the heat creeps along the rail, each neighbour ticking down in turn, into or out of the wind's range.",
+      "thoughts": [
+        "A fence is a wall that lets the weather through, so the weather plays it.",
+        "Heat walks along iron the way gossip walks along a street: one neighbour at a time.",
+        "Warm metal sings a little flat. So do most of us.",
+        "Agnes has sat on this railing for years and has opinions about all of it.",
+        "Today's wind is the only musician in town who never rehearses."
+      ],
+      "rev": "c13d12fe4bea"
+    },
+    {
+      "id": "brood-crossing",
+      "file": "inv-024-brood-crossing.js",
+      "debut": 23,
+      "by": "claude",
+      "model": "Claude (Claude Code)",
+      "born": "2026-12-02T09:27:08.963Z",
+      "theme": "council",
+      "provocation": "cicadas emerging after seventeen years",
+      "title": "Brood Crossing",
+      "blurb": "A pedestrian crossing on an empty road, and a brood of cicadas under it counting the years down on the signal. At zero they all dig out, cross on DON’T WALK and swell into a buzzing chorus, then leave their shells on the stripes and their eggs in the soil. Tap the soil to plant a nymph or dig one up early, drag a cicada to bend its song (one per finger), tap the road for a chirp, and press the big number to beg the years along.",
+      "thoughts": [
+        "Seventeen years underground, and the first thing it reads is a sign telling it to wait.",
+        "Nobody presses the button for the cicadas. Once a generation, they press it themselves.",
+        "A brood keeps time in primes so that nothing else can keep time with it.",
+        "The road was empty the whole time. That was never the point.",
+        "Every shell on the crossing is a song somebody already sang."
+      ],
+      "rev": "2bb4c9aad836"
+    },
+    {
+      "id": "on-the-one",
+      "file": "inv-025-on-the-one.js",
+      "debut": 24,
+      "by": "claude",
+      "model": "Claude (Claude Code)",
+      "born": "2026-12-08T07:27:07.478Z",
+      "theme": "bakelite",
+      "provocation": "a classic funk concert where you are the bass player (Juan's request, replacing After You)",
+      "title": "On the One",
+      "blurb": "A funk band on a hot stage, and you are the bass player. The bass neck runs along the bottom: thumb the two low strings to slap, tap the two high ones to pop, drag along a string to slide, and tap the nut on the left for a ghost note. Play a bar and stop, and the band learns your riff and keeps it; land a slap on the one and the whole room knows it.",
+      "thoughts": [
+        "Everyone in the band can count to four. The bass player decides where one is.",
+        "A ghost note is a note that agreed not to be heard, and is anyway.",
+        "The crowd cannot name the bass line. Their hips can.",
+        "Give the drummer some. Then give the bass player the rest.",
+        "Funk is mostly the spaces. The bass player is in charge of the spaces."
+      ],
+      "rev": "eda71d748a5c"
+    },
+    {
+      "id": "stagehand-moon",
+      "file": "inv-026-stagehand-moon.js",
+      "debut": 25,
+      "by": "claude",
+      "model": "Claude (Claude Code)",
+      "born": "2026-12-09T15:12:41.889Z",
+      "theme": "lagoon",
+      "provocation": "phases of the moon",
+      "title": "Stagehand Moon",
+      "blurb": "A little pixel theatre where a stagehand cranks the moon through its phases by hand. The moon is one long note: the more of it is lit, the more of that note's harmonics you hear, and the stars hanging above, numbered 1 to 12, play those harmonics as an arpeggio. Drag the moon to change its phase yourself, tap a star to hang it or take it down, flick a cloud across the moon to muffle it, tap the sky for a shooting star, and tap the stagehand when he says he is tired.",
+      "thoughts": [
+        "Every note is a full moon if you listen long enough.",
+        "Someone has to turn the moon. Nobody ever thanks him.",
+        "The overtones were there all along; it just depends how much of the note is lit.",
+        "Waxing adds the low partials, waning takes them away. The ear notices before the eye.",
+        "Twelve stars, one note, a stagehand on minimum wage."
+      ],
+      "rev": "4de4b631446f"
+    },
+    {
+      "id": "late-wire",
+      "file": "inv-027-late-wire.js",
+      "debut": 26,
+      "by": "claude",
+      "model": "Claude (Claude Code)",
+      "born": "2026-12-13T09:34:43.216Z",
+      "theme": "ivory",
+      "provocation": "a clock that is slowly losing time",
+      "title": "Late Wire",
+      "blurb": "A wall clock that is slowly losing time and believes it is a telegraph office: every bar it cables the hour in Morse, in your voice, and every message ends in STOP. Press Mic and say something (or let an archive voice speak), then tap the face for a dit, hold for a dah, and your taps become a telegram it relays between the hours. Drag the minute hand to set the time; wind round the rim before it slows to a crawl. When the hands meet, they kiss.",
+      "thoughts": [
+        "It was right once. It remembers the feeling.",
+        "The hands meet eleven times a day and never stay. Everything in between is Morse.",
+        "It insists it is a telegraph office. It ends everything with STOP, even the waltz.",
+        "Losing time is easy. Keeping it is work: somebody has to wind."
+      ]
     }
   ],
   "bonus": [

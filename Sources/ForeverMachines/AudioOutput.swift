@@ -80,5 +80,25 @@ final class AudioOutput {
     }
 
     func pause() { wanted = false; if let e = engineStorage, e.isRunning { e.pause() } }
+
+    private var file: AVAudioFile?
+    /// what plays, written to a file as it plays (AAC in .m4a, else 24-bit WAV)
+    func record(to url: URL) throws {
+        let e = engine
+        let fmt = e.mainMixerNode.outputFormat(forBus: 0)
+        let aac = url.pathExtension.lowercased() == "m4a"
+        let settings: [String: Any] = aac
+            ? [AVFormatIDKey: kAudioFormatMPEG4AAC, AVSampleRateKey: fmt.sampleRate, AVNumberOfChannelsKey: 2, AVEncoderBitRateKey: 256_000]
+            : [AVFormatIDKey: kAudioFormatLinearPCM, AVSampleRateKey: fmt.sampleRate, AVNumberOfChannelsKey: 2, AVLinearPCMBitDepthKey: 24]
+        let f = try AVAudioFile(forWriting: url, settings: settings, commonFormat: fmt.commonFormat, interleaved: fmt.isInterleaved)
+        e.mainMixerNode.removeTap(onBus: 0)
+        e.mainMixerNode.installTap(onBus: 0, bufferSize: 4096, format: fmt) { b, _ in try? f.write(from: b) }
+        file = f
+    }
+
+    func stopRecording() {
+        engineStorage?.mainMixerNode.removeTap(onBus: 0)
+        file = nil
+    }
     var isRunning: Bool { engineStorage?.isRunning ?? false }
 }
