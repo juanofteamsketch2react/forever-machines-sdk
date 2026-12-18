@@ -102,6 +102,14 @@ window.FM_THEMES = (function () {
       accent: '#ff8fc0', accent2: '#5cf2c8', 'accent-ink': '#04141a', track: '#12404a', field: '#06191e', 'field-ink': '#d9f5ee',
       screen: '#031014', 'screen-ink': '#5cf2c8', 'screen-alt': '#ff8fc0', 'screen-dim': '#0f3138',
     }),
+    // Forever Games' 1-Bit: warm paper and near-black, like a little monochrome handheld. The kit redraws every screen
+    // in six tones (TONES in kit.js; the screen colours below sit on them) and dithers what falls between
+    T('onebit', '1-Bit', {
+      page: '#d9d4c9', 'page-ink': '#1e1d1b', dev: '#e6e2d8', head: '#dcd8cd', line: '#a9a59c', ink: '#1e1d1b', dim: '#55534e',
+      accent: '#2e2d2a', accent2: '#6a675f', 'accent-ink': '#f7f5f0', track: '#b3afa4', field: '#f7f5f0', 'field-ink': '#1e1d1b',
+      screen: '#141412', 'screen-ink': '#f7f5f0', 'screen-alt': '#c8c4ba', 'screen-dim': '#7d7a72',
+      'screen-accent': '#c8c4ba', 'screen-accent2': '#a09d94',
+    }),
   ];
   const all = curated.concat(extra);
 

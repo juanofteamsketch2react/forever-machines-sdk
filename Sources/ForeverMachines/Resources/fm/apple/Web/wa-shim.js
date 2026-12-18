@@ -256,6 +256,17 @@
   class Input extends Node { constructor(ctx) { super(ctx, 'in'); this.numberOfInputs = 0; } }
   class Destination extends Node { constructor(ctx) { super(ctx, 'dest'); this.maxChannelCount = 2; this.numberOfOutputs = 0; } }
 
+  // the low-tech core (native/chip): register writes as [seconds, register, value, …]
+  class Chip extends Node {
+    constructor(ctx, kind) { super(ctx, 'chip', kind); }
+    write(list) {
+      if (!list.length) return;
+      const t0 = list[0], rel = new Array(list.length);
+      for (let i = 0; i < list.length; i += 3) { rel[i] = +(list[i] - t0).toFixed(6); rel[i + 1] = list[i + 1]; rel[i + 2] = list[i + 2]; }
+      op('cw', this._id, t0, rel);
+    }
+  }
+
   // IIRFilterNode: the engine runs it; its frequency response is computed here, from the coefficients
   class IIRFilter extends Node {
     constructor(ctx, ff, fb) {
@@ -320,6 +331,7 @@
     addEventListener() {} removeEventListener() {}
     __fmInput() { return this._in || (this._in = new Input(this)); }   // one per context, kept for its whole life
     createGain() { return new Gain(this); }
+    createChip(kind) { return new Chip(this, kind | 0); }
     createOscillator() { return new Oscillator(this); }
     createBiquadFilter() { return new Biquad(this); }
     createStereoPanner() { return new Panner(this); }

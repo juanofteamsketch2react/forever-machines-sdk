@@ -111,7 +111,7 @@ window.FMCatalog = (function () {
   // takes no number from the line: one that drops after No. 015 is No. 015½ and sits between No. 015 and No. 016
   // (a second in the same week is 015¾). In the code it is index 500 + k, and its address is /501 + k. ──
   const BONUS_BASE = 500;
-  const HALVES = ['½', '¾', '⅞'];
+  const HALVES = ['½', '¾', '⅞', '¹⁵⁄₁₆'];
   function bonuses(reg, nowMs, clk) {
     const out = [], per = {};
     for (const [k, b] of (reg.bonus || []).entries()) {

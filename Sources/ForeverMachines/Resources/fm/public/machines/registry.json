@@ -556,6 +556,26 @@
         "The hands meet eleven times a day and never stay. Everything in between is Morse.",
         "It insists it is a telegraph office. It ends everything with STOP, even the waltz.",
         "Losing time is easy. Keeping it is work: somebody has to wind."
+      ],
+      "rev": "c8a7a11bc2ce"
+    },
+    {
+      "id": "dit-dah-darling",
+      "file": "inv-028-dit-dah-darling.js",
+      "debut": 27,
+      "by": "claude",
+      "model": "Claude (Claude Code)",
+      "born": "2026-12-16T10:28:03.034Z",
+      "theme": "sulfur",
+      "provocation": "Morse code and lovers",
+      "title": "Dit Dah Darling",
+      "blurb": "Two lovers on opposite shores of an ASCII ocean, and a groove box between them. The word in big letters is sent in Morse over a beat in your Meter: every dit a short chop of this week's voice, every dah a long one, and each one crosses the sea and comes back from the far shore as whale song. Hold the sea to key your own dits and dahs (they join the loop, higher up the sea is a higher note), drag down while holding for a tape stop, two fingers wipe your keying, tap or drag a big letter to change it, tap the pads to pick which slices of the voice may speak.",
+      "thoughts": [
+        "A kiss is a dit. Missing someone is a dah.",
+        "The ocean adds nothing but time, and somehow that is the part that hurts.",
+        "Every love letter is a rhythm the other one learns by heart.",
+        "Whales have been doing long distance for fifty million years. Ask them.",
+        "Eighty-eight: what operators sent when the words ran out."
       ]
     }
   ],
@@ -655,6 +675,78 @@
       "dropped": "2026-11-20T07:50:39+01:00",
       "note": "It was built for a night at the retreat by the sea, and slipped out through the garden gate to join the collection.",
       "rev": "bff13b39ca89"
+    },
+    {
+      "id": "snow-day",
+      "file": "snow-day.js",
+      "by": "claude",
+      "model": "Claude (Claude Code)",
+      "born": "2026-12-15T12:00:00.000Z",
+      "title": "Snow Day",
+      "blurb": "The arcade on the first snow day of the holidays: sleigh bells on every beat, a bouncy bass, bright offbeat brass and a glockenspiel singing a carol nobody has heard before. Tap the snow globe to shake it: the snow flies and the bells ring out. Made for Forever Games, where it plays in the arcade over the holidays.",
+      "thoughts": [
+        "Every carol was new once.",
+        "The sleigh bells were left over from last year and nobody asked.",
+        "Snow is just rain that took the scenic route."
+      ],
+      "theme": "ultraviolet",
+      "dropped": "2026-12-15T17:19:21Z",
+      "note": "It was made for Forever Games, where it plays in the arcade, and wandered over to join the collection.",
+      "rev": "4e53ab7cd1f5"
+    },
+    {
+      "id": "konbini-lofi",
+      "file": "konbini-lofi.js",
+      "by": "claude",
+      "model": "Claude (Claude Code)",
+      "born": "2026-12-15T12:00:00.000Z",
+      "title": "Konbini Lofi",
+      "blurb": "Two in the morning at the convenience store: a dusty boom-bap beat, warm electric piano chords on a wobbly tape, a deep bass and a few soft bells over vinyl crackle. Tap the screen to scratch the record; drag up and down to bend the tape. Made for Forever Games, where it plays in the arcade aisle.",
+      "thoughts": [
+        "The fridge hum is in tune with the chords. Nobody planned that.",
+        "Studying, technically.",
+        "Every snare in here is a little late on purpose."
+      ],
+      "theme": "midnight",
+      "dropped": "2026-12-17T09:00:00+01:00",
+      "note": "It was made for Forever Games, where it plays in the arcade, and wandered over to join the collection.",
+      "rev": "29cbda825be2"
+    },
+    {
+      "id": "kissaten-jazz",
+      "file": "kissaten-jazz.js",
+      "by": "claude",
+      "model": "Claude (Claude Code)",
+      "born": "2026-12-15T12:00:00.000Z",
+      "title": "Kissaten Jazz",
+      "blurb": "A jazz trio in a coffee shop at four in the afternoon: brushes, a walking upright bass and a piano comping soft chords, taking a short solo now and then. Tap the screen to drop a sugar cube in the coffee and the piano answers with a little run. Made for Forever Games, where it plays in the arcade aisle.",
+      "thoughts": [
+        "The owner has played this record every day since 1979.",
+        "A walking bass has somewhere to be, but no hurry.",
+        "Nobody has ever finished their coffee in here."
+      ],
+      "theme": "bakelite",
+      "dropped": "2026-12-18T09:00:00+01:00",
+      "note": "It was made for Forever Games, where it plays in the arcade, and wandered over to join the collection.",
+      "rev": "8718ccfb780c"
+    },
+    {
+      "id": "aoyama-samba",
+      "file": "aoyama-samba.js",
+      "by": "claude",
+      "model": "Claude (Claude Code)",
+      "born": "2026-12-15T12:00:00.000Z",
+      "title": "Aoyama Samba",
+      "blurb": "A sunny shibuya-kei samba on a Sunday in Aoyama: a surdo on the two, tamborims and a shaker, a Rhodes on the partido alto, a harpsichord running up the chords and a whistled tune that answers itself. Tap the screen for a cuíca; higher up is higher. Made for Forever Games, where it plays in the arcade aisle.",
+      "thoughts": [
+        "Everyone here owns exactly one very good coat.",
+        "The harpsichord was a bargain at the flea market.",
+        "A samba is a walk that forgot where it was going."
+      ],
+      "theme": "riso",
+      "dropped": "2026-12-19T09:00:00+01:00",
+      "note": "It was made for Forever Games, where it plays in the arcade, and wandered over to join the collection.",
+      "rev": "587eb2b71a0f"
     }
   ]
 }

@@ -8,8 +8,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "FMCore",
-            url: "https://github.com/juanofteamsketch2react/forever-machines-sdk/releases/download/0.4.6/FMCore.xcframework.zip",
-            checksum: "098b955701064695d2e593f8146ef9b7c7b24da94e6fd2718fc852558810e019"
+            url: "https://github.com/juanofteamsketch2react/forever-machines-sdk/releases/download/0.4.7/FMCore.xcframework.zip",
+            checksum: "3c607741601b525caa7517d333c7d770dda9ca84c572e299e1ac06919f5ba34f"
         ),
         .target(
             name: "ForeverMachines",
